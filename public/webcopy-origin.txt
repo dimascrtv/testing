@@ -1,0 +1,520 @@
+Uri: http://fonts.googleapis.com/css?family=Poppins:400%2C700%2C600&display=swap&ver=4.2.4
+File Name: C:\Downloaded Web Sites\websitetesting.local\css
+Content Type: text/css
+
+Uri: http://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf
+File Name: C:\Downloaded Web Sites\websitetesting.local\s\poppins\v24\pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: http://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf
+File Name: C:\Downloaded Web Sites\websitetesting.local\s\poppins\v24\pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: http://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfedw.ttf
+File Name: C:\Downloaded Web Sites\websitetesting.local\s\poppins\v24\pxiEyp8kv8JHgFVrJJfedw.ttf
+Content Type: font/ttf
+
+Uri: http://websitetesting.local/
+File Name: C:\Downloaded Web Sites\websitetesting.local\index.htm
+Content Type: text/html
+
+Uri: http://websitetesting.local/comments/feed/
+File Name: C:\Downloaded Web Sites\websitetesting.local\comments\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: http://websitetesting.local/feed/
+File Name: C:\Downloaded Web Sites\websitetesting.local\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: http://websitetesting.local/sample-page/
+File Name: C:\Downloaded Web Sites\websitetesting.local\sample-page\index.htm
+Content Type: text/html
+
+Uri: http://websitetesting.local/sample-page/feed/
+File Name: C:\Downloaded Web Sites\websitetesting.local\sample-page\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: http://websitetesting.local/wp-admin/images/loading.gif
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\images\loading.gif
+Content Type: image/gif
+
+Uri: http://websitetesting.local/wp-admin/images/w-logo-gray.png?ver=20260303
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\images\w-logo-gray.png
+Content Type: image/png
+
+Uri: http://websitetesting.local/wp-admin/images/wordpress-logo-gray.svg?ver=20260303
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\images\wordpress-logo-gray.svg
+Content Type: image/svg+xml
+
+Uri: http://websitetesting.local/wp-admin/js/password-strength-meter.min.js?ver=7.0.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\js\password-strength-meter.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-admin/js/user-profile.min.js?ver=7.0.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\js\user-profile.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-admin/load-scripts.php?c=0&load[chunk_0]=clipboard,jquery-core,jquery-migrate,zxcvbn-async,wp-hooks&ver=7.0.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\load-scripts.php
+Content Type: application/javascript
+
+Uri: http://websitetesting.local/wp-admin/load-styles.php?c=0&dir=ltr&load[chunk_0]=dashicons,buttons,forms,l10n,wp-base-styles,login&ver=7.0.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-admin\load-styles.php
+Content Type: text/css
+
+Uri: http://websitetesting.local/wp-content/themes/twentytwentyfive/assets/fonts/fira-code/FiraCode-VariableFont_wght.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\themes\twentytwentyfive\assets\fonts\fira-code\FiraCode-VariableFont_wght.woff2
+Content Type: application/font-woff2
+
+Uri: http://websitetesting.local/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\themes\twentytwentyfive\assets\fonts\manrope\Manrope-VariableFont_wght.woff2
+Content Type: application/font-woff2
+
+Uri: http://websitetesting.local/wp-includes/fonts/dashicons.eot?99ac726223c749443b642ce33df8b800
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\fonts\dashicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: http://websitetesting.local/wp-includes/fonts/dashicons.ttf?99ac726223c749443b642ce33df8b800
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\fonts\dashicons.ttf
+Content Type: application/font-sfnt
+
+Uri: http://websitetesting.local/wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\dist\a11y.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\dist\dom-ready.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\dist\i18n.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=96a846e1d7b789c39ab9
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\dist\script-modules\block-library\navigation\view.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=efaa5193bbad9c60ffd1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\dist\script-modules\interactivity\index.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-includes/js/underscore.min.js?ver=1.13.8
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\underscore.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-includes/js/wp-util.min.js?ver=7.0.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-includes\js\wp-util.min.js
+Content Type: application/x-javascript
+
+Uri: http://websitetesting.local/wp-json/
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\index.htm
+Content Type: application/json
+
+Uri: http://websitetesting.local/wp-json/oembed/1.0/embed?url=http:%2F%2Fwebsitetesting.local%2F
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: http://websitetesting.local/wp-json/oembed/1.0/embed?url=http:%2F%2Fwebsitetesting.local%2F&format=xml
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: http://websitetesting.local/wp-json/oembed/1.0/embed?url=http:%2F%2Fwebsitetesting.local%2Fsample-page%2F
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: http://websitetesting.local/wp-json/oembed/1.0/embed?url=http:%2F%2Fwebsitetesting.local%2Fsample-page%2F&format=xml
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: http://websitetesting.local/wp-json/wp/v2/pages/2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\wp\v2\pages\2
+Content Type: application/json
+
+Uri: http://websitetesting.local/wp-json/wp/v2/pages/6
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-json\wp\v2\pages\6
+Content Type: application/json
+
+Uri: http://websitetesting.local/wp-login.php
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-login.php-2.html
+Content Type: text/html
+
+Uri: http://websitetesting.local/wp-login.php?action=lostpassword
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-login.php-1.html
+Content Type: text/html
+
+Uri: http://websitetesting.local/wp-login.php?redirect_to=http:%2F%2Fwebsitetesting.local%2Fwp-admin%2F&reauth=1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-login.php.html
+Content Type: text/html
+
+Uri: http://websitetesting.local/xmlrpc.php?rsd
+File Name: C:\Downloaded Web Sites\websitetesting.local\xmlrpc.php
+Content Type: text/xml
+
+Uri: https://agrotanisejahtera.co.id/comments/feed/
+File Name: C:\Downloaded Web Sites\websitetesting.local\comments\feed\index-1.htm
+Content Type: application/rss+xml
+
+Uri: https://agrotanisejahtera.co.id/feed/
+File Name: C:\Downloaded Web Sites\websitetesting.local\feed\index-1.htm
+Content Type: application/rss+xml
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/carousel-block/build/carousel-legacy/style-index.css?ver=2.1.5
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\carousel-block\build\carousel-legacy\style-index.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=4.0.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor-pro\assets\css\conditionals\popup.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor-pro/assets/css/conditionals/transitions.min.css?ver=4.0.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor-pro\assets\css\conditionals\transitions.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor-pro/assets/css/widget-gallery.min.css?ver=4.0.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor-pro\assets\css\widget-gallery.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.0.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor-pro\assets\css\widget-nav-menu.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor-pro/assets/css/widget-slides.min.css?ver=4.0.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor-pro\assets\css\widget-slides.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\conditionals\apple-webkit.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\conditionals\e-swiper.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\frontend.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-divider.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-heading.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-icon-box.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-icon-box.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-icon-list.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-image.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-social-icons.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/css/widget-video.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\css\widget-video.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\animations\styles\fadeInUp.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/animations/styles/zoomInDown.min.css?ver=4.1.1
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\animations\styles\zoomInDown.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/e-gallery/css/e-gallery.min.css?ver=1.2.0
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\e-gallery\css\e-gallery.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.49.0
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\eicons\css\elementor-icons.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.49.0
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.49.0
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.49.0
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.woff
+Content Type: application/font-woff
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\font-awesome\css\fontawesome.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\font-awesome\css\solid.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff
+Content Type: application/font-woff
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\elementor\assets\lib\swiper\v8\css\swiper.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/master-slider/public/assets/css/common/loading-2.gif
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\master-slider\public\assets\css\common\loading-2.gif
+Content Type: image/gif
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/master-slider/public/assets/css/masterslider.main.css?ver=3.11.2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\master-slider\public\assets\css\masterslider.main.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/wps-visitor-counter/styles/css/default.css?ver=1.4.9
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\wps-visitor-counter\styles\css\default.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/plugins/wps-visitor-counter/styles/js/custom.js?ver=1.4.9
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\plugins\wps-visitor-counter\styles\js\custom.js
+Content Type: application/x-javascript
+
+Uri: https://agrotanisejahtera.co.id/wp-content/themes/neve/style-main-new.min.css?ver=4.2.4
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\themes\neve\style-main-new.min.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2022/08/pulee2.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2022\08\pulee2.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/01/Logo-Agrotani-Sejahtera-1.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\01\Logo-Agrotani-Sejahtera-1.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/12/help-desk-150x150.png
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\12\help-desk-150x150.png
+Content Type: image/png
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/12/protection-150x150.png
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\12\protection-150x150.png
+Content Type: image/png
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/12/security.png
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\12\security.png
+Content Type: image/png
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/12/seeding.png
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\12\seeding.png
+Content Type: image/png
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/12/tree-1-150x150.png
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\12\tree-1-150x150.png
+Content Type: image/png
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2023/12/tree-1.png
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2023\12\tree-1.png
+Content Type: image/png
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/02/Jual-Bibit-Pohon-Sengon.jpg
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\02\Jual-Bibit-Pohon-Sengon.jpg
+Content Type: image/jpeg
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/10.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\10.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Bibit-Alpukat-Import.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Bibit-Alpukat-Import.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Bibit-Durian-Montong.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Bibit-Durian-Montong.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Bibit-Gaharu.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Bibit-Gaharu.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Bibit-Kelengkeng-Merah.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Bibit-Kelengkeng-Merah.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Bibit-Rambutan-Rafia.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Bibit-Rambutan-Rafia.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Bibit.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Bibit.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/green_leaves-removebg-preview-1.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\green_leaves-removebg-preview-1.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/green_leaves-removebg-preview.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\green_leaves-removebg-preview.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/green_leaves_vector-removebg-previ.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\green_leaves_vector-removebg-previ.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/green_leaves_vector-removebg-preview.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\green_leaves_vector-removebg-preview.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Hijaukan-Kota.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Hijaukan-Kota.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Kota-Hijau.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Kota-Hijau.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/logo-agrotani-landscape.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\logo-agrotani-landscape.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/logo-perusahaan-atas-768x224.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\logo-perusahaan-atas-768x224.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Penghijauan-PEMKAB-BOJONEGORO.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Penghijauan-PEMKAB-BOJONEGORO.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Baobab.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Baobab.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Flamboyan.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Flamboyan.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Glodokan-Tiang.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Glodokan-Tiang.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Kamboja-Fosil.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Kamboja-Fosil.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Ketapang.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Ketapang.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Moringa.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Moringa.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Palem-Raja.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Palem-Raja.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Pule-Fosil.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Pule-Fosil.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Tabebuya.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Tabebuya.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pohon-Trembesi.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pohon-Trembesi.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/PT.-Adhi-Karya-dan-PT.-Nindya-Karya-1.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\PT.-Adhi-Karya-dan-PT.-Nindya-Karya-1.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Pucuk-Merah.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Pucuk-Merah.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2024/03/Taman.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2024\03\Taman.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2025/07/Pengerjaan-Gudang-Garam.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2025\07\Pengerjaan-Gudang-Garam.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2025/07/Pengerjaan-IMIP-2.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2025\07\Pengerjaan-IMIP-2.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2025/07/PT-MHI.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2025\07\PT-MHI.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2026/01/cropped-Logo-Agrotani-Sejahtera-Crop-180x180.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2026\01\cropped-Logo-Agrotani-Sejahtera-Crop-180x180.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/2026/01/cropped-Logo-Agrotani-Sejahtera-Crop-192x192.webp
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\2026\01\cropped-Logo-Agrotani-Sejahtera-Crop-192x192.webp
+Content Type: image/webp
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/css/abyssinicasil.css?ver=1748231322
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\css\abyssinicasil.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1748231318
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\css\poppins.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1748231310
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\css\roboto.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1748231315
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\css\robotoslab.css
+Content Type: text/css
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/abyssinicasil-oy1h8ezoqk7ii3rk_45wkoc8j5uedli.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\abyssinicasil-oy1h8ezoqk7ii3rk_45wkoc8j5uedli.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxibyp8kv8jhgfvrlbt5z1xlfq.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\poppins-pxibyp8kv8jhgfvrlbt5z1xlfq.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxibyp8kv8jhgfvrlcz7z1xlfq.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\poppins-pxibyp8kv8jhgfvrlcz7z1xlfq.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxibyp8kv8jhgfvrldd4z1xlfq.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\poppins-pxibyp8kv8jhgfvrldd4z1xlfq.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxibyp8kv8jhgfvrlej6z1xlfq.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\poppins-pxibyp8kv8jhgfvrlej6z1xlfq.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxieyp8kv8jhgfvrjjfecg.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\poppins-pxieyp8kv8jhgfvrjjfecg.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxigyp8kv8jhgfvrjjluchta.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\poppins-pxigyp8kv8jhgfvrjjluchta.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2
+Content Type: font/woff2
+
+Uri: https://agrotanisejahtera.co.id/wp-content/uploads/master-slider/custom.css?ver=18.9
+File Name: C:\Downloaded Web Sites\websitetesting.local\wp-content\uploads\master-slider\custom.css
+Content Type: text/css
+
